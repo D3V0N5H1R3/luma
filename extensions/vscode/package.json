@@ -376,7 +376,7 @@
         "package": "npm run compile && vsce package"
     },
     "dependencies": {
-        "minimatch": "^11.0.4",
+        "minimatch": "^11.0.8",
         "vscode-languageclient": "11.0.0"
     },
     "devDependencies": {
